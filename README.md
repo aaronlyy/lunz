@@ -12,6 +12,7 @@ I built this project because a friend wanted to share his screen while keeping i
 
 # What I learned
 - Running a go process with no terminal
+- Loading a toml config into a struct using [BurntSushi/toml](github.com/BurntSushi/toml)
 
 ## TODO
 
@@ -19,7 +20,7 @@ I built this project because a friend wanted to share his screen while keeping i
 - [ ] Identify platform
 - [ ] Capture screenshot and save to file
 - [ ] Capture video and save to file
-- [ ] Read yaml config
+- [x] Read toml config
 - [ ] Send images to server
 - [ ] Send video to server 
 
